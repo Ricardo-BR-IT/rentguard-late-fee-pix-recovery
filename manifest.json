@@ -1,0 +1,61 @@
+{
+  "schema_version": "4.0",
+  "slug": "rentguard-late-fee-pix-recovery",
+  "name": "RentGuard – Late Fee & PIX Recovery",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • Real Estate Rent Management & Late Fee Recovery",
+  "pitch_summary": "Recover up to 30% of overdue rent in 10 seconds, saving 2 hours of manual follow‑up per week.",
+  "price_display": "R$ 49,90/mês",
+  "actions": [
+    "calculate_recovery",
+    "sync_overdue_rents",
+    "generate_pix_link"
+  ],
+  "sample_payload": {
+    "rent_amount": 2500.0,
+    "days_overdue": 15,
+    "property_type": "apartment",
+    "tenant_name": "João Silva",
+    "has_insurance": true,
+    "late_fee_rate": 0.02,
+    "interest_rate_monthly": 0.01
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/rentguard-late-fee-pix-recovery/checkout.php?plan=Pro&amount=97.0&currency=brl",
+  "value_hook": "Instantly see how much you can recover from a late rent in 10 seconds—no login required.",
+  "aha_metric_label": "Potential Recovery / Month",
+  "free_tier_limit": "5 simulations/day",
+  "paywall_trigger": "You have exceeded 5 simulations; upgrade to unlock unlimited calculations and real‑time sync.",
+  "pricing_anchor_roi": "For R$49,90 you save 2 hours/week (R$200/month) and recover 30% of overdue rent—ROI 400% in first month.",
+  "faq_items": [
+    {
+      "question": "Como o RentGuard calcula a multa e juros de aluguel atrasado?",
+      "answer": "Usamos a legislação brasileira: multa de 2% sobre o valor do aluguel e juros de 1% ao mês, calculados pro‑rata por dia."
+    },
+    {
+      "question": "O RentGuard integra com o Asaas?",
+      "answer": "Sim, você pode importar automaticamente os contratos e pagamentos do Asaas via webhook, sem precisar de OAuth."
+    },
+    {
+      "question": "Posso recuperar o valor atrasado via PIX?",
+      "answer": "Sim, o RentGuard gera um QR Code PIX com CRC16-CCITT para pagamento instantâneo, facilitando a recuperação."
+    }
+  ],
+  "seo_keywords": [
+    "recuperar aluguel atrasado",
+    "cálculo de multa aluguel",
+    "PIX para aluguel",
+    "gestão de aluguel atrasado",
+    "rent recovery tool",
+    "late fee calculation Brazil"
+  ],
+  "whatsapp_share_text": "Veja quanto você pode recuperar de aluguéis atrasados em 10 segundos! Teste agora e compartilhe com seus colegas.",
+  "critic_score": 82,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 17,
+    "organic_seo_whatsapp_viral": 15,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
